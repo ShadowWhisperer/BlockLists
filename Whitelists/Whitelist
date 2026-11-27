@@ -1,5 +1,37 @@
 
 #####################################################
+# Optional
+#####################################################
+# 2a7e9.v.fwmrm.net                    #Ad         [Video]   channel4.com
+# doubleclick.net                      #Ad         [Video]   Cnet
+#
+# telemetry.malwarebytes.com           #Analytics  [Software]  AdwCleaner
+# analytics.dolphin-emu.org            #Analytics  [Software]  Dolphin Emulator
+# analytics.home-assistant.io          #Analytics  [Software]  Home-Assistant
+# usage.wled.me                        #Analytics  [Software]  WLED (Opt-In)
+#
+# supl.google.com                      #GPS
+#
+# telemetry.api.2kcoretech.online      #Tracker    [Game]      PGA Tour 2k1
+# activity.windows.com                 #Tracker    [App]       Microsoft Authenticator, Breaks backup
+# googletagmanager.com                 #Tracker    [Images]    prxperformance.com
+#
+# letsconnect.at                       #Widget     Live Chat Button
+# widget.harnessapp.com                #Widget     Donation Button
+#
+
+
+#####################################################
+# Need more testing
+#####################################################
+# androidtvsetupwraithfe-pa.googleapis.com   #Might cause new Google TV home to crash (1st time setup)
+# stk.hsprotect.net                          #Might break creating a new Hotmail account -> Hold to prove you're not a bot
+
+
+
+
+
+#####################################################
 # Antivirus
 #####################################################
 my-win.avast.com                                    #AVG         Activate Free Version
@@ -618,6 +650,7 @@ t1-2.p-cdn.us                                        #App   Pandora (Breaks Audi
 t1-4.p-cdn.us                                        #App   Pandora (Breaks Audio)  Roku TV Box
 t1-3.p-cdn.us                                        #App   Pandora (Breaks Audio)  Roku TV Box
 t1-5.p-cdn.us                                        #App   Pandora (Breaks Audio)  Roku TV Box
+gql-graphql-gateway.prod.k8s.onepeloton.com          #App   Pelaton (Breaks videos)
 service-hub-builder-ga.prd.pluto.tv                  #App   Pluto (Breaks app)
 service-media-catalog.clusters.pluto.tv              #App   Pluto (Breaks channel guide)
 service-recommender.clusters.pluto.tv                #App   Pluto (Breaks channel guide)
@@ -767,32 +800,3 @@ log.nordot.jp                               #Tracker - Breaks Site - news.jp (Se
 geocode.xyz                                 #Tracker - Breaks Zip code lookup (Weather Apps)
 rta.xboxlive.com                            #Tracker - Breaks games that use Xbox Live (Multiplayer)
 kangaroo.vocento.com                        #Tracker - Prevents site access -> abc.es
-
-
-
-#####################################################
-# Optional
-#####################################################
-# 2a7e9.v.fwmrm.net                    #Ad         [Video]   channel4.com
-# doubleclick.net                      #Ad         [Video]   Cnet
-#
-# telemetry.malwarebytes.com           #Analytics  [Software]  AdwCleaner
-# analytics.dolphin-emu.org            #Analytics  [Software]  Dolphin Emulator
-# analytics.home-assistant.io          #Analytics  [Software]  Home-Assistant
-# usage.wled.me                        #Analytics  [Software]  WLED (Opt-In)
-#
-# supl.google.com                      #GPS
-#
-# telemetry.api.2kcoretech.online      #Tracker    [Game]      PGA Tour 2k1
-# googletagmanager.com                 #Tracker    [Images]    prxperformance.com
-#
-# letsconnect.at                       #Widget     Live Chat Button
-# widget.harnessapp.com                #Widget     Donation Button
-#
-
-
-#####################################################
-# Need more testing
-#####################################################
-# androidtvsetupwraithfe-pa.googleapis.com   #Might cause new Google TV home to crash (1st time setup)
-# stk.hsprotect.net                          #Might break create new hotmail acctount, hold to prove not a bot

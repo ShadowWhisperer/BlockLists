@@ -1,8 +1,8 @@
 #
 #    File: UrlShortener
 #    Info: URL Shorteners. Can be used to mask malicious domains
-# Domains: 5,981
-# Updated: 11/17/2026  00:15 (12:15 AM CST)
+# Domains: 5,984
+# Updated: 11/27/2026  17:32 (5:32 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/UrlShortener
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -945,6 +945,8 @@ casashort.live
 cash4share.com
 cashurl.win
 casinurl.io
+casnest.com
+casqaro.com
 casualient.com
 casvi.sbs
 catbrood.com
@@ -2587,6 +2589,7 @@ lavtp.cyou
 layana.link
 lb.cm
 lbocc.com
+lckyrll.com
 l.cnr.it
 lcp.ovh
 ldgr.info
