@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 990
-# Updated: 11/27/2026  17:32 (5:32 PM CST)
+# Domains: 991
+# Updated: 11/29/2026  01:21 (1:21 AM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -485,6 +485,7 @@ ipv6check-udp.steamcontent.com                      #Software    Steam
 ipv6check-udp.steamserver.net                       #Software    Steam
 void.steelseries.com                                #Software      SteelSeries - Nahimic Audio (MSI Laptop)
 quickconnect.to                                     #Software   Synology QuickConnect (Cloud Storage)
+syscute.com                                         #Software   SysCute
 thunderbird-settings.thunderbird.net                #Software   Thunderbird (?) Kinto
 bench.utorrent.com                                  #Software     µTorrent
 macupdate.utorrent.com                              #Software     µTorrent - Updates

@@ -1,8 +1,8 @@
 #
 #    File: Chat
 #    Info: Chat Dialog Boxes
-# Domains: 583
-# Updated: 11/27/2026  17:32 (5:32 PM CST)
+# Domains: 587
+# Updated: 11/29/2026  01:21 (1:21 AM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Chat
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -145,12 +145,14 @@ chatidcdn.com
 chatid.com
 chat.intertops.eu
 chatling.ai
+chat.linuxhostsupport.com
 chatlio.com
 chat.modelcentro.com
 chat.outboundengine.com
 chatovod.ru
 chatpath.com
 chatplus.jp
+chat.qoreai.com
 chatra.io
 chat.rumahweb.com
 chat-sdk.textedge.net
@@ -545,6 +547,8 @@ usemessages.com
 userbot.ai
 user.com
 userlike.com
+usizy.com
+usizy.es
 usrsprt.com
 us-west-2-chat-server.frontapp.com
 va-chat.ups.com
