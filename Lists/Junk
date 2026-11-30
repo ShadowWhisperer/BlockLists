@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 991
-# Updated: 11/29/2026  01:21 (1:21 AM CST)
+# Domains: 993
+# Updated: 11/29/2026  21:56 (9:56 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -220,6 +220,7 @@ ujs.alttext.ai                                      #AI Image Description
 
 accessibilityassistant.com                          #Accessibility Widget
 accessibilityserver.org                             #Accessibility Widget
+accessiblyapp.com                                   #Accessibility Widget
 d5c8kzvnetr32.cloudfront.net                        #Accessibility Widget
 dlieyhrm30x3f.cloudfront.net                        #Accessibility Widget
 equally.ai                                          #Accessibility Widget
@@ -263,6 +264,7 @@ uc.cn                                               #Browser - UC
 ucweb.com                                           #Browser - UC
 zen-browser.app                                     #Browser - Zen Browser
 
+adavoid.org                                         #Browser Extension
 ad-blocker.org                                      #Browser Extension
 adblock.fr                                          #Browser Extension
 adblockghost.com                                    #Browser Extension

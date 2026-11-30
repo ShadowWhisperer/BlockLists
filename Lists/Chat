@@ -1,8 +1,8 @@
 #
 #    File: Chat
 #    Info: Chat Dialog Boxes
-# Domains: 587
-# Updated: 11/29/2026  01:21 (1:21 AM CST)
+# Domains: 589
+# Updated: 11/29/2026  21:56 (9:56 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Chat
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -119,6 +119,7 @@ chatbot.novaonx.com
 chatbot.pef.czu.cz
 chatbot.planetart.com
 chatbotprod.blob.core.windows.net
+chatbot.roobrik.com
 chatbot-service.vegas.com
 chatbot-staging.novaonx.com
 chatbot.suncorpbank.com.au
@@ -353,6 +354,7 @@ ladesk.com
 laiye.com
 landbot.io
 lasio.ai
+leadster.com.br
 lena-llm-test.s3.us-east-1.amazonaws.com
 letslinc.com
 lg-chatbot.com
