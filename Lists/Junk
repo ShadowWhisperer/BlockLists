@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 993
-# Updated: 11/29/2026  21:56 (9:56 PM CST)
+# Domains: 994
+# Updated: 12/2/2026  09:56 (9:56 AM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -454,6 +454,7 @@ firefox.settings.services.mozilla.com               #Software   FireFox
 snippets.cdn.mozilla.net                            #Software   FireFox
 snippets.mozilla.com                                #Software   FireFox
 glarysoft.com                                       #Software  Glary Utilities
+ifunbox_update.fkzf.com                             #Software  ifunbox
 iobit.com.s3.amazonaws.com                          #Software    IoBit
 iobit.com                                           #Software    IoBit
 updates3.iobit.com.s3.amazonaws.com                 #Software    IoBit
