@@ -1,8 +1,8 @@
 #
 #    File: Tracking
 #    Info: Analytics, Diagnostics, Metrics, Public IP, Location
-# Domains: 134,493
-# Updated: 12/4/2026  17:19 (5:19 PM CST)
+# Domains: 134,489
+# Updated: 12/4/2026  23:45 (11:45 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -4692,6 +4692,7 @@ analytics.13ernat.net
 analytics.143614.xyz
 analytics.163.com
 analytics.16e.be
+analytics16-normal-useast8.tiktokw.us
 analytics.1789.fr
 analytics.17k.com
 analytics.17-solutions.net
@@ -17149,6 +17150,7 @@ analytics.vivint.com
 analytics.vivoqui.it
 analytics.vivun.com
 analytics.vivy.app
+analytics.vixcloud.cc
 analytics.vixio.support
 analytics.vizcart.io
 analytics.vizer.tech
@@ -75195,10 +75197,6 @@ optimise.net
 optimix.cn
 optimizeanalytics.com
 optimize.eneatec.com
-optimize.ly
-optimizely.com
-optimizely.co.uk
-optimizely-edge.com
 optimizely.samsara.com
 optimizely.wsj.com
 optimost.com
@@ -85171,8 +85169,6 @@ reports.tvms.io
 reports.yellowbook.com
 report.tantanapp.com
 report-uri.cloudflare.com
-report-uri.com
-report-uri.io
 reportus.parallels.com
 report.voltreffer.media
 reportwest-midas.codmwest.com
