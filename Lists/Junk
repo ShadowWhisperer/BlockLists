@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 994
-# Updated: 12/2/2026  09:56 (9:56 AM CST)
+# Domains: 996
+# Updated: 12/6/2026  13:33 (1:33 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -713,6 +713,8 @@ donorbox.org                                        #Webpages - Icon (Donate But
 d1sssn74k2rfxk.cloudfront.net                       #Webpages - Icon (Donate Button)
 s3.feedly.com                                       #Webpages - Icon (Follow Page)
 api.star-history.com                                #Webpages - Image (Github start history chart)
+shoplive.cloud                                      #Webpages - Live Shopping
+shoplive.video                                      #Webpages - Live Shopping
 i.bigmir.net                                        #Webpages - Social Media (Sharing)
 usocial.pro                                         #Webpages - Social Media (Sharing)
 addtoany.com                                        #Webpages - Social Media (Universal Sharing)
