@@ -1,8 +1,8 @@
 #
 #    File: UrlShortener
 #    Info: URL Shorteners. Can be used to mask malicious domains
-# Domains: 5,985
-# Updated: 11/29/2026  01:21 (1:21 AM CST)
+# Domains: 5,986
+# Updated: 12/6/2026  21:36 (9:36 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/UrlShortener
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -1126,6 +1126,7 @@ cpamax.in
 cph.bz
 cplay.top
 cpl.so
+cpmlink.net
 cpn.mobi
 cptl.me
 cp.tx.group
