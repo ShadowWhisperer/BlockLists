@@ -1,8 +1,8 @@
 #
 #    File: AI
 #    Info: LLMs, Chatbots, Music/Photo/Video generation
-# Domains: 154
-# Updated: 12/4/2026  16:50 (4:50 PM CST)
+# Domains: 155
+# Updated: 12/7/2026  12:10 (12:10 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -15,6 +15,7 @@ agentsdk.ai
 agentsdk.dev
 agents.inc
 agents.manage.microsoft.com
+ai-chat.bsg.brave.com
 aiease.ai
 aigirlfriend.wtf
 ai.google
