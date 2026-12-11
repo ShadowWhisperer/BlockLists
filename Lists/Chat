@@ -1,8 +1,8 @@
 #
 #    File: Chat
 #    Info: Chat Dialog Boxes
-# Domains: 589
-# Updated: 11/29/2026  21:56 (9:56 PM CST)
+# Domains: 591
+# Updated: 12/10/2026  21:49 (9:49 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Chat
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -166,6 +166,7 @@ chat.stream-io-api.com
 chat.suncorp.com.au
 chatsupport.co
 chatsvc.getgobot.com
+chatterresearch.com
 chat.topbet.eu
 chatty.net
 chat.us-east-1.prod.mrc-sunrise.marketing.aws.dev
@@ -309,6 +310,7 @@ heyday.ai
 heyguest.ai
 hiplatform.com
 hpchatbot.com
+hubspotv2.use1-marketplace-1p-apps-prod-red.if.webflow.services
 hyro.ai
 iadvize.com
 iflychat.com
