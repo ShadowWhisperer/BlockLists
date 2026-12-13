@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 994
-# Updated: 12/10/2026  21:49 (9:49 PM CST)
+# Domains: 996
+# Updated: 12/12/2026  20:19 (8:19 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -279,6 +279,8 @@ pie.org                                             #Browser Extension
 vid-adblocker.com                                   #Browser Extension
 video-adblock.com                                   #Browser Extension
 videodownloaderultimate.com                         #Browser Extension
+premiumadblocker.net                                #Browser Extension
+adblockerpremium.com                                #Browser Extension
 
 curtivendi.com.br                                   #Cash Back
 ebates.com                                          #Cash Back
