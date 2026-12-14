@@ -1,8 +1,8 @@
 #
 #    File: Tunnels
 #    Info: VPNs & Proxies
-# Domains: 1,028
-# Updated: 11/29/2026  01:21 (1:21 AM CST)
+# Domains: 1,030
+# Updated: 12/14/2026  11:36 (11:36 AM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tunnels
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -423,6 +423,7 @@ msc.mcafee.com
 mtr-ca.prcdn.net
 mullvad.net
 mus.cisco.com
+myiphide.com
 myip.io
 my-proxy.com
 myproxy.help
@@ -486,6 +487,7 @@ onion.ws
 onlineipchanger.com
 onyx7.com
 opengw.net
+openlibrenet.com
 openvpn.com
 openvpn.net
 oraclevpn.com
