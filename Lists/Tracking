@@ -1,8 +1,8 @@
 #
 #    File: Tracking
 #    Info: Analytics, Diagnostics, Metrics, Public IP, Location
-# Domains: 134,599
-# Updated: 12/14/2026  11:36 (11:36 AM CST)
+# Domains: 134,603
+# Updated: 12/14/2026  20:34 (8:34 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -15721,6 +15721,7 @@ analyticsstg.cloud.coveo.com
 analytics.stg.online.xl.pt
 analytics-stg.zhdk.ch
 analytics.stickup.bg
+analytics.stickysites.ch
 analytics.stifter-haus.at
 analytics.stifterhaus.at
 analytics.stifter-haus.eu
@@ -28522,6 +28523,7 @@ d2mjzob2nc713b.cloudfront.net
 d2n92a4bi8klzf.cloudfront.net
 d2na2p72vtqyok.cloudfront.net
 d2nj2idkddbtuj.cloudfront.net
+d2nysvt2e2u12u.cloudfront.net
 d2o5idwacg3gyw.cloudfront.net
 d2o9p5vky89u4e.cloudfront.net
 d2oarllo6tn86.cloudfront.net
@@ -76226,6 +76228,7 @@ personalization-api.delta.com
 personalization.bloomberg.com
 personalization.centech.glulive.com
 personalization.dell.com
+personalization-speedtest.omega.maestra.io
 personalization-web-stable.mindbox.ru
 personalize.hindustantimes.com
 personalize.ml.dhx.autodesk.com
@@ -111556,6 +111559,7 @@ starman-new.fathomdns.com
 starmatrix11.com
 star.photobubble.co.uk
 starry-galaxy.com
+start.aftersell.app
 startapp.com
 start.dahausdigital.com
 startdigital.resettfitness.com.br
