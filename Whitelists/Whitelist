@@ -2,22 +2,23 @@
 #####################################################
 # Optional
 #####################################################
-# 2a7e9.v.fwmrm.net                    #Ad         [Video]   channel4.com
-# doubleclick.net                      #Ad         [Video]   Cnet
+# 2a7e9.v.fwmrm.net                             #Ad         [Video]   channel4.com
+# doubleclick.net                               #Ad         [Video]   Cnet
 #
-# telemetry.malwarebytes.com           #Analytics  [Software]  AdwCleaner
-# analytics.dolphin-emu.org            #Analytics  [Software]  Dolphin Emulator
-# analytics.home-assistant.io          #Analytics  [Software]  Home-Assistant
-# usage.wled.me                        #Analytics  [Software]  WLED (Opt-In)
+# telemetry.malwarebytes.com                    #Analytics  [Software]  AdwCleaner
+# analytics.dolphin-emu.org                     #Analytics  [Software]  Dolphin Emulator
+# fog-external-reporting-entries.fogproject.us  #Analytics  [Software]  Fog
+# analytics.home-assistant.io                   #Analytics  [Software]  Home-Assistant
+# usage.wled.me                                 #Analytics  [Software]  WLED (Opt-In)
 #
-# supl.google.com                      #GPS
+# supl.google.com                               #GPS
 #
-# telemetry.api.2kcoretech.online      #Tracker    [Game]      PGA Tour 2k1
-# activity.windows.com                 #Tracker    [App]       Microsoft Authenticator, Breaks backup
-# googletagmanager.com                 #Tracker    [Images]    prxperformance.com
+# telemetry.api.2kcoretech.online               #Tracker    [Game]      PGA Tour 2k1
+# activity.windows.com                          #Tracker    [App]       Microsoft Authenticator, Breaks backup
+# googletagmanager.com                          #Tracker    [Images]    prxperformance.com
 #
-# letsconnect.at                       #Widget     Live Chat Button
-# widget.harnessapp.com                #Widget     Donation Button
+# letsconnect.at                                #Widget     Live Chat Button
+# widget.harnessapp.com                         #Widget     Donation Button
 #
 
 
@@ -382,6 +383,8 @@ encrypted-tbn2.gstatic.com                       #Google   Images
 encrypted-tbn3.gstatic.com                       #Google   Images
 gstatic.com                                      #Google   Images
 t0.gstatic.com                                   #Google   Images (Click an image in WEB search results) *Side popup
+t1.gstatic.com                                   #Google   Images (Fav icons)
+t2.gstatic.com                                   #Google   Images (Fav icons)
 redirector.gvt1.com                              #Google   Chrome
 people-pa.googleapis.com                         #Google   Contacts Sync (Phone)
 peoplestack-pa.clients6.google.com               #Google   Contacts Sync (Phone)
