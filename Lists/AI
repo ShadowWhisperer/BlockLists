@@ -1,8 +1,8 @@
 #
 #    File: AI
 #    Info: LLMs, Chatbots, Music/Photo/Video generation
-# Domains: 159
-# Updated: 12/13/2026  13:05 (1:05 PM CST)
+# Domains: 165
+# Updated: 12/15/2026  18:32 (6:32 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -16,10 +16,12 @@ agentsdk.dev
 agents.inc
 agents.manage.microsoft.com
 ai-chat.bsg.brave.com
+ai-chat.pro
 aiease.ai
 aigirlfriend.wtf
 ai.google
 ai.google.com
+aiimagetovideo.pro
 aipose.ai
 aiquickdraw.com
 aireel.net
@@ -56,6 +58,7 @@ deepfiction.ai
 deepimg.ai
 deepseek.com
 deepswaper.net
+deevision.cc
 designs.ai
 domoai.app
 dosu.dev
@@ -95,12 +98,14 @@ image-upscaling.net
 jan.ai
 joyfun.ai
 kling.ai
+kore.ai
 linke.ai
 lmstudio.ai
 lyxi.ai
 m365copilotapp.svc.cloud.microsoft
 macaly.com
 magichour.ai
+magiclight.ai
 meshy.ai
 meta.ai
 metaaivm.com
@@ -133,6 +138,7 @@ rork.com
 saeedai.com
 scite.ai
 scout.yahoo.com
+senzia.cc
 shengshu-ai.com
 softr.app
 soulfun.ai

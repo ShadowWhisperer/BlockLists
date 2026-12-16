@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 996
-# Updated: 12/12/2026  20:19 (8:19 PM CST)
+# Domains: 998
+# Updated: 12/15/2026  18:32 (6:32 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -473,15 +473,17 @@ movavi.id                                           #Software   Movavi (Says not
 duapp.com                                           #Software  Nox (Android Emulator)
 services.gfe.nvidia.com                             #Software      Nvidia - GeForce Experience (Updates)
 af.opera.com                                        #Software    Opera - Autofill
-desktop-assistant-sub.osp.opera.software            #Software    Opera - Desktop Assistant
 browser-notifications.opera.com                     #Software    Opera - Notifications
-sd-suggestions.operacdn.com                         #Software    Opera - Speed Dial Suggestions
+cashback-api-production.operacdn.com                #Software    Opera - Cash Back
 cashback.opera.com                                  #Software    Opera - Cash Back
+desktop-assistant-sub.osp.opera.software            #Software    Opera - Desktop Assistant
+features.opera-api2.com                             #Software    Opera
+opera-shopping.cb.ft-api.com                        #Software    Opera
+sd-suggestions.operacdn.com                         #Software    Opera - Speed Dial Suggestions
 pdq.com                                             #Software    PDQ
 appexnw.com                                         #Software  Pokki (Start Menu)
 pokki.com                                           #Software  Pokki (Start Menu)
 pokkinw.com                                         #Software  Pokki (Start Menu)
-cashback-api-production.operacdn.com                #Software    Opera - Cash Back
 real.com                                            #Software      RealPlayer
 plugon.us                                           #Software     ShowMyPc  After Exit
 steambroadcast.akamaized.net                        #Software    Steam - Broadcast Gameplay
