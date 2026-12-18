@@ -1,8 +1,8 @@
 #
 #    File: Junk
 #    Info: Surveys, Personally Untrusted Software, Search Engines, etc
-# Domains: 998
-# Updated: 12/15/2026  18:32 (6:32 PM CST)
+# Domains: 999
+# Updated: 12/18/2026  10:35 (10:35 AM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Junk
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -144,6 +144,7 @@ word-cross.appspot.com                              #Android  [Game]  Wordscapes
 
 alliance4creativity.com                             #Anti-Piracy
 
+combocleaner.com                                    #Antimalware  Combo Cleaner
 superantispyware.com                                #Antimalware  SuperAntiSpyware
 enigmasoftware.com                                  #Antimalware  SpyHunter
 
