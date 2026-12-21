@@ -1,8 +1,8 @@
 #
 #    File: UrlShortener
 #    Info: URL Shorteners. Can be used to mask malicious domains
-# Domains: 5,988
-# Updated: 12/10/2026  21:49 (9:49 PM CST)
+# Domains: 5,989
+# Updated: 12/21/2026  16:10 (4:10 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/UrlShortener
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -2551,6 +2551,7 @@ kuoo.life
 kurl.ru
 kurv.gr
 kurz.jetzt
+kutt.to
 kuty.me
 kuykendall-lauren.life
 kuyla.me
