@@ -1,8 +1,8 @@
 #
 #    File: Microsoft
 #    Info: Apps, Bing, Tiles, Unknown
-# Domains: 551
-# Updated: 11/10/2026  11:11 (11:11 AM CST)
+# Domains: 546
+# Updated: 12/29/2026  15:25 (3:25 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Microsoft
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -425,9 +425,6 @@ connect.microsoft.com
 contoso.com
 corpext.msitadfs.glbdns2.microsoft.com
 corp.sts.microsoft.com
-cp501.prod.do.dsp.mp.microsoft.com
-cp601.prod.do.dsp.mp.microsoft.com
-cp801.prod.do.dsp.mp.microsoft.com
 crl.microsoft.com
 cs1.wpc.v0cdn.net
 c-s.cms.ms.akadns.net
@@ -435,7 +432,6 @@ csp.microsoft.com
 df.cfp.microsoft.com
 dgps-eus2.cloudapp.net
 directory.services.live.com
-disc801.prod.do.dsp.mp.microsoft.com
 dispatch.kahuna.glbdns2.microsoft.com
 dmd.metaservices.microsoft.com
 eagle.sapphire.microsoftapp.net
@@ -474,7 +470,6 @@ ipv4.login.msa.akadns6.net
 iriscoremetadataprod.blob.core.windows.net
 i.s-microsoft.com
 jcmsfd.account.microsoft.com
-kv601.prod.do.dsp.mp.microsoft.com
 lb1.www.ms.akadns.net
 lgincdnvzeuno.azureedge.net
 licensingphone.mp.microsoft.com
