@@ -15,7 +15,7 @@
     Marketing        Marketing, Ebay Listing Tools, etc  
     Microsoft        Apps, Bing, Bloat, Tiles, etc  
     Remote           Domains used for remote sessions  
-    Risk             Bad ISP/Bots/Spam, Keyloggers, Device Monitoring, GPS, etc  
+    Risk             Bad ISP/Bots/Spam, Keyloggers, Device Monitoring, etc  
     Scam             Fake freight, gift cards, pets, products, firearms, news, support, etc  
     Shock            Gore, Torture
     Top_Level        Top Level Domains. Sorted by continent, then by country
